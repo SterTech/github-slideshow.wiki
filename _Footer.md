@@ -1,0 +1,1 @@
+run test/ generate eth through combat ("x=2")
